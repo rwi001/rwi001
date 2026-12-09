@@ -1,37 +1,51 @@
-![logo](https://github.com/rwi001/rwi001/blob/main/banner.jpeg)
-<h1 align="center">Hi 👋, I'm Ravi Sharma</h1>
-<h3 align="center">A passionate Full Stack Java Developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://github.com/rwi001/rwi001/blob/main/xyz.gif">
+<div align="center">
 
-- 🔭 I’m currently working on **MERN**
+<img src="./profile/cards/01-header.svg" width="100%" alt="Ravi Sharma — Header" />
 
-- 🌱 I’m currently learning **.**
-
-- 💬 Ask me about **react**
-
-- 📫 How to reach me **rwi.sharma001@gmail.com**
-
-- ⚡ Fun fact **I think i am Funny....😀**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/rwi_007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rwi_007" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ravi-kumar-1a976b284" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ravi-kumar-1a976b284" height="30" width="40" /></a>
-<a href="https://instagram.com/itz_hulk.0_0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itz_hulk.0_0" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/@rwi123" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="@rwi123" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/rwi_sharma001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="rwi_sharma001" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/rwi001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="rwi001" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rwi001&color=FF8A3D&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> 
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
+<img src="./profile/cards/02-about.svg" width="100%" alt="About Ravi Sharma" />
+
+<img src="./profile/cards/03-tech-stack.svg" width="100%" alt="Tech Stack — 36 Tools" />
+
+<p align="center">
+  <img src="./profile/cards/04a-stats.svg" width="49%" alt="GitHub Stats" />
+  <img src="./profile/cards/04b-langs.svg" width="49%" alt="Most Used Languages" />
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rwi001&show_icons=true&locale=en&layout=compact" alt="rwi001" /></p>
+<img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution Streak" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rwi001&show_icons=true&locale=en" alt="rwi001" /></p>
+<img src="./profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rwi001&" alt="rwi001" /></p>
+<img src="./profile/cards/07-activity.svg" width="100%" alt="Contribution Activity — Last 60 Days" />
+
+<img src="./profile/cards/08-trophies.svg" width="100%" alt="Trophy Cabinet" />
+
+<img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
+
+<img src="./profile/cards/10-cp.svg" width="100%" alt="Competitive Programming" />
+
+<p align="center">
+  <a href="https://github.com/rwi001/Resume-Screening"><img src="./profile/cards/11a-project-1.svg" width="49%" alt="Resume-Screening" /></a>
+  <a href="https://github.com/rwi001/Pizza-Delivery-Application"><img src="./profile/cards/11b-project-2.svg" width="49%" alt="Pizza-Delivery-Application" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rwi001/Malware-Analysis"><img src="./profile/cards/11c-project-3.svg" width="49%" alt="Malware-Analysis" /></a>
+  <a href="https://github.com/rwi001/Intelli-Read-"><img src="./profile/cards/11d-project-4.svg" width="49%" alt="Intelli-Read-" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:rwi.sharma001@gmail.com"><img src="./profile/cards/12a-btn-1.svg" width="13.4%" alt="Email" /></a>
+  <a href="https://linkedin.com/in/ravi-kumar-1a976b284"><img src="./profile/cards/12b-btn-2.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/rwi001/"><img src="./profile/cards/12c-btn-3.svg" width="13.4%" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/rwi123"><img src="./profile/cards/12d-btn-4.svg" width="13.4%" alt="CodeChef" /></a>
+  <a href="https://www.geeksforgeeks.org/user/rwi001/"><img src="./profile/cards/12e-btn-5.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+  <a href="https://www.hackerrank.com/rwi_sharma001"><img src="./profile/cards/12f-btn-6.svg" width="13.4%" alt="HackerRank" /></a>
+  <a href="https://twitter.com/rwi_007"><img src="./profile/cards/12g-btn-7.svg" width="13.4%" alt="X / Twitter" /></a>
+</p>
+
+<img src="./profile/cards/13-footer.svg" width="100%" alt="Footer" />
+
+</div>
